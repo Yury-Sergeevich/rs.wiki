@@ -9,3 +9,16 @@ simple-git-hooks | Легкие Git хуки | 3.1.1 | ✅ Универсаль�
 lightningcss | Обработка CSS | 1.25.0 | ✅ Через Rspack | npm install lightningcss --save-dev | Нативный CSS-пайплайн
 eslint-plugin-stylistic | Правила форматирования | 0.3.0 | ✅ Совместим | npm install @stylistic/eslint-plugin --save
 
+
+````
+### Базовый набор
+npm install @unocss/nuxt @nuxt/rspack @nuxt/eslint --save-dev
+
+### Опциональные инструменты
+npm install vite-plugin-visualizer simple-git-hooks @stylistic/eslint-plugin --save-dev
+
+### Для TypeScript
+npm install typescript @nuxt/types --save-dev
+
+````
+
